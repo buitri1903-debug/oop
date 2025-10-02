@@ -1,0 +1,12 @@
+# Bỏ qua folder Visual Studio
+.vs/
+
+# Bỏ qua folder build
+bin/
+obj/
+
+# Bỏ qua file tạm
+*.user
+*.suo
+*.cache
+*.log

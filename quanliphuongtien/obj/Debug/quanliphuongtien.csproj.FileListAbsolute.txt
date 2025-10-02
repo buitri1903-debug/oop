@@ -1,0 +1,7 @@
+C:\Users\MINH TRI\Desktop\oop\quanliphuongtien\quanliphuongtien\bin\Debug\quanliphuongtien.exe.config
+C:\Users\MINH TRI\Desktop\oop\quanliphuongtien\quanliphuongtien\bin\Debug\quanliphuongtien.exe
+C:\Users\MINH TRI\Desktop\oop\quanliphuongtien\quanliphuongtien\bin\Debug\quanliphuongtien.pdb
+C:\Users\MINH TRI\Desktop\oop\quanliphuongtien\quanliphuongtien\obj\Debug\quanliphuongtien.csproj.AssemblyReference.cache
+C:\Users\MINH TRI\Desktop\oop\quanliphuongtien\quanliphuongtien\obj\Debug\quanliphuongtien.csproj.CoreCompileInputs.cache
+C:\Users\MINH TRI\Desktop\oop\quanliphuongtien\quanliphuongtien\obj\Debug\quanliphuongtien.exe
+C:\Users\MINH TRI\Desktop\oop\quanliphuongtien\quanliphuongtien\obj\Debug\quanliphuongtien.pdb
